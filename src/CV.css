@@ -1,0 +1,172 @@
+/* CV Container - ATS Friendly Styles */
+.cv-container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 40px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cv-content {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 60px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.cv-header {
+  text-align: center;
+  margin-bottom: 40px;
+  border-bottom: 2px solid #333333;
+  padding-bottom: 20px;
+}
+
+.cv-header h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #000000;
+  margin: 0 0 10px 0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.cv-title {
+  font-size: 16px;
+  color: #333333;
+  margin: 0;
+  font-weight: normal;
+}
+
+/* Sections */
+.cv-section {
+  margin-bottom: 30px;
+}
+
+.cv-section h2 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #000000;
+  text-transform: uppercase;
+  margin: 0 0 15px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #cccccc;
+  letter-spacing: 0.5px;
+}
+
+.cv-section p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333333;
+  margin: 8px 0;
+  text-align: justify;
+}
+
+/* Job Experience */
+.cv-job {
+  margin-bottom: 25px;
+}
+
+.cv-job h3 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000000;
+  margin: 0 0 5px 0;
+}
+
+.cv-company {
+  font-size: 14px;
+  color: #555555;
+  font-weight: normal;
+  margin: 0 0 3px 0;
+}
+
+.cv-dates {
+  font-size: 13px;
+  color: #666666;
+  font-style: italic;
+  margin: 0 0 10px 0;
+}
+
+.cv-job ul {
+  margin: 10px 0 0 20px;
+  padding: 0;
+}
+
+.cv-job ul li {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333333;
+  margin-bottom: 8px;
+  text-align: justify;
+}
+
+/* Education */
+.cv-education {
+  margin-bottom: 20px;
+}
+
+.cv-education h3 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000000;
+  margin: 0 0 5px 0;
+}
+
+.cv-institution {
+  font-size: 14px;
+  color: #555555;
+  margin: 0 0 3px 0;
+}
+
+/* Skills */
+.cv-skills-category {
+  margin-bottom: 20px;
+}
+
+.cv-skills-category h3 {
+  font-size: 15px;
+  font-weight: bold;
+  color: #000000;
+  margin: 0 0 10px 0;
+}
+
+.cv-section ul {
+  margin: 0 0 0 20px;
+  padding: 0;
+}
+
+.cv-section ul li {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+/* Print Styles */
+@media print {
+  .cv-container {
+    background-color: #ffffff;
+    padding: 0;
+  }
+
+  .cv-content {
+    box-shadow: none;
+    padding: 20px;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cv-content {
+    padding: 30px 20px;
+  }
+
+  .cv-header h1 {
+    font-size: 26px;
+  }
+
+  .cv-section h2 {
+    font-size: 16px;
+  }
+}
